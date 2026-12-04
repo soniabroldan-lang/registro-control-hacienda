@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Consultas - Gestión de Hacienda</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL SISTEMA -->
+    <header class="header">
+
+        <div class="header__logo-container">
+
+            <img
+                class="header__logo"
+                src="logo1.png"
+                alt="Logo del establecimiento">
+
+            <div>
+                <h1>Gestión de Hacienda</h1>
+                <p>Sistema de gestión y seguimiento de ganado bovino</p>
+            </div>
+
+        </div>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="header__nav--menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="animales.html">Animales</a>
+            <a href="reproduccion.html">Reproducción</a>
+            <a href="nacimientos.html">Nacimientos</a>
+            <a href="sanidad.html">Sanidad</a>
+            <a href="engorde.html">Engorde</a>
+            <a href="consultas.html" class="active">Consultas</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+
+        <!-- PRESENTACIÓN -->
+        <section class="bienvenida">
+
+            <h2>Consulta de animales</h2>
+
+            <p>
+                Consulte la información y el historial de cada
+                animal mediante su número de caravana.
+            </p>
+
+        </section>
+
+
+        <!-- FORMULARIO DE BÚSQUEDA -->
+        <section class="section-card">
+
+            <h3>Buscar animal</h3>
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="caravana">Número de caravana</label>
+                        <input type="text" id="caravana"
+                            name="caravana" maxlength="10"
+                            placeholder="Ej.: AR-0025" required>
+                    </div>
+
+                </div>
+
+                <br>
+
+                <button type="submit" class="btn-primary">
+                    Buscar animal
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- INFORMACIÓN GENERAL -->
+        <section class="section-card">
+
+            <h3>Información general del animal</h3>
+
+            <p>Datos de ejemplo de la versión piloto.</p>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>Caravana</th>
+                            <th>Categoría</th>
+                            <th>Ubicación</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>AR-0025</td>
+                            <td>Vaca</td>
+                            <td>Tambo</td>
+                            <td>
+                                <span class="badge badge-activo">
+                                    Activo
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAL REPRODUCTIVO -->
+        <section class="section-card">
+
+            <h3>Historial reproductivo</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID ciclo</th>
+                            <th>Caravana toro</th>
+                            <th>Fecha de servicio</th>
+                            <th>Fecha de tacto</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>AR-0108</td>
+                            <td>10/08/2026</td>
+                            <td>15/09/2026</td>
+                            <td>Preñada</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAL DE NACIMIENTOS -->
+        <section class="section-card">
+
+            <h3>Historial de nacimientos</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID ciclo</th>
+                            <th>Caravana de la cría</th>
+                            <th>Fecha de nacimiento</th>
+                            <th>Sexo</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td colspan="4">
+                                No hay nacimientos registrados
+                                para el ciclo de ejemplo.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAL SANITARIO -->
+        <section class="section-card">
+
+            <h3>Historial sanitario</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>Intervención</th>
+                            <th>Producto</th>
+                            <th>Fecha</th>
+                            <th>Próxima fecha</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Vacunación</td>
+                            <td>Vacuna antiaftosa</td>
+                            <td>15/10/2026</td>
+                            <td>Sin programar</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            Sistema de Gestión de Hacienda — Versión Piloto
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

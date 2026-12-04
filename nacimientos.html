@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nacimientos - Gestión de Hacienda</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL SISTEMA -->
+    <header class="header">
+
+        <div class="header__logo-container">
+
+            <img
+                class="header__logo"
+                src="logo1.png"
+                alt="Logo del establecimiento">
+
+            <div>
+                <h1>Gestión de Hacienda</h1>
+                <p>Sistema de gestión y seguimiento de ganado bovino</p>
+            </div>
+
+        </div>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="header__nav--menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="animales.html">Animales</a>
+            <a href="reproduccion.html">Reproducción</a>
+            <a href="nacimientos.html" class="active">Nacimientos</a>
+            <a href="sanidad.html">Sanidad</a>
+            <a href="engorde.html">Engorde</a>
+            <a href="consultas.html">Consultas</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+
+        <!-- FORMULARIO DE NACIMIENTOS -->
+        <section class="section-card">
+
+            <h3>Registrar nacimiento</h3>
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="id-ciclo">ID del ciclo reproductivo</label>
+                        <input type="number" id="id-ciclo"
+                            name="id_ciclo" min="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="caravana-cria">Caravana de la cría</label>
+                        <input type="text" id="caravana-cria"
+                            name="caravana_cria" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha-nacimiento">Fecha de nacimiento</label>
+                        <input type="date" id="fecha-nacimiento"
+                            name="fecha_nacimiento" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sexo-cria">Sexo de la cría</label>
+                        <select id="sexo-cria" name="sexo_cria" required>
+                            <option value="">Seleccionar</option>
+                            <option value="macho">Macho</option>
+                            <option value="hembra">Hembra</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="observaciones">Observaciones</label>
+                        <textarea id="observaciones"
+                            name="observaciones" rows="3"></textarea>
+                    </div>
+
+                </div>
+
+                <br>
+
+                <button type="submit" class="btn-primary">
+                    Guardar nacimiento
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- LISTADO DE NACIMIENTOS -->
+        <section class="section-card">
+
+            <h3>Listado de nacimientos</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID ciclo</th>
+                            <th>Caravana de la cría</th>
+                            <th>Fecha de nacimiento</th>
+                            <th>Sexo</th>
+                            <th>Observaciones</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- Fila de ejemplo -->
+                        <tr>
+                            <td>1</td>
+                            <td>AR-0251</td>
+                            <td>25/11/2026</td>
+                            <td>Hembra</td>
+                            <td>Sin observaciones</td>
+                            <td>Editar | Eliminar</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            Sistema de Gestión de Hacienda — Versión Piloto
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

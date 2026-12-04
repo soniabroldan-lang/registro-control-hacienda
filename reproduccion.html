@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reproducción - Gestión de Hacienda</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL SISTEMA -->
+    <header class="header">
+
+        <div class="header__logo-container">
+
+            <img
+                class="header__logo"
+                src="logo1.png"
+                alt="Logo del establecimiento">
+
+            <div>
+                <h1>Gestión de Hacienda</h1>
+                <p>Sistema de gestión y seguimiento de ganado bovino</p>
+            </div>
+
+        </div>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="header__nav--menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="animales.html">Animales</a>
+            <a href="reproduccion.html" class="active">Reproducción</a>
+            <a href="nacimientos.html">Nacimientos</a>
+            <a href="sanidad.html">Sanidad</a>
+            <a href="engorde.html">Engorde</a>
+            <a href="consultas.html">Consultas</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+
+        <!-- FORMULARIO DE ALTA -->
+        <section class="section-card">
+
+            <h3>Registrar ciclo reproductivo</h3>
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="caravana-madre">Caravana de la madre</label>
+                        <input type="text" id="caravana-madre"
+                            name="caravana_madre" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="caravana-toro">Caravana del toro</label>
+                        <input type="text" id="caravana-toro"
+                            name="caravana_toro" maxlength="10">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha-servicio">Fecha de servicio</label>
+                        <input type="date" id="fecha-servicio"
+                            name="fecha_servicio" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha-tacto">Fecha de tacto</label>
+                        <input type="date" id="fecha-tacto"
+                            name="fecha_tacto">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="resultado">Resultado</label>
+                        <select id="resultado" name="resultado">
+                            <option value="">Seleccionar</option>
+                            <option value="preñada">Preñada</option>
+                            <option value="vacia">Vacía</option>
+                            <option value="rechazo">Rechazo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="observaciones">Observaciones</label>
+                        <textarea id="observaciones"
+                            name="observaciones" rows="3"></textarea>
+                    </div>
+
+                </div>
+
+                <br>
+
+                <button type="submit" class="btn-primary">
+                    Guardar registro
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- LISTADO DE CICLOS REPRODUCTIVOS -->
+        <section class="section-card">
+
+            <h3>Listado de ciclos reproductivos</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID ciclo</th>
+                            <th>Caravana madre</th>
+                            <th>Caravana toro</th>
+                            <th>Fecha de servicio</th>
+                            <th>Fecha de tacto</th>
+                            <th>Resultado</th>
+                            <th>Observaciones</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- Fila de ejemplo -->
+                        <tr>
+                            <td>1</td>
+                            <td>AR-0025</td>
+                            <td>AR-0108</td>
+                            <td>10/08/2026</td>
+                            <td>15/09/2026</td>
+                            <td>Preñada</td>
+                            <td>Sin observaciones</td>
+                            <td>Editar | Eliminar</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            Sistema de Gestión de Hacienda — Versión Piloto
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

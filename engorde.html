@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Engorde - Gestión de Hacienda</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL SISTEMA -->
+    <header class="header">
+
+        <div class="header__logo-container">
+
+            <img
+                class="header__logo"
+                src="logo1.png"
+                alt="Logo del establecimiento">
+
+            <div>
+                <h1>Gestión de Hacienda</h1>
+                <p>Sistema de gestión y seguimiento de ganado bovino</p>
+            </div>
+
+        </div>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="header__nav--menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="animales.html">Animales</a>
+            <a href="reproduccion.html">Reproducción</a>
+            <a href="nacimientos.html">Nacimientos</a>
+            <a href="sanidad.html">Sanidad</a>
+            <a href="engorde.html" class="active">Engorde</a>
+            <a href="consultas.html">Consultas</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+
+        <!-- PRESENTACIÓN -->
+        <section class="bienvenida">
+
+            <h2>Gestión de engorde</h2>
+
+            <p>
+                Seguimiento y control de los animales destinados
+                al engorde en el establecimiento.
+            </p>
+
+        </section>
+
+
+        <!-- RESUMEN DEL FEEDLOT -->
+        <section class="panel">
+
+            <h2>Resumen del feedlot</h2>
+
+            <p>Datos de ejemplo de la versión piloto.</p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Animales activos</h3>
+                    <p>2</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Animales vendidos</h3>
+                    <p>1</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Bajas registradas</h3>
+                    <p>0</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LISTADO DE ANIMALES EN ENGORDE -->
+        <section class="section-card">
+
+            <h3>Listado de animales en engorde</h3>
+
+            <div class="table-responsive">
+
+                <table class="data-table">
+
+                    <thead>
+                        <tr>
+                            <th>Caravana</th>
+                            <th>Categoría</th>
+                            <th>Ubicación</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- Filas de ejemplo -->
+                        <tr>
+                            <td>AR-0002</td>
+                            <td>Novillo</td>
+                            <td>Feedlot</td>
+                            <td>
+                                <span class="badge badge-venta">
+                                    Vendido
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>AR-0003</td>
+                            <td>Novillo</td>
+                            <td>Feedlot</td>
+                            <td>
+                                <span class="badge badge-activo">
+                                    Activo
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>AR-0004</td>
+                            <td>Ternero</td>
+                            <td>Feedlot</td>
+                            <td>
+                                <span class="badge badge-activo">
+                                    Activo
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <br>
+
+            <a href="animales.html" class="boton">
+                Gestionar animales
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            Sistema de Gestión de Hacienda — Versión Piloto
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

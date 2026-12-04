@@ -1,0 +1,404 @@
+/* =====================================================
+   1. VARIABLES GENERALES
+   ===================================================== */
+   :root {
+    --primary:  #2d6a4f;
+    --primary-dark: #1b4332;
+    --primary-light: #52b788;
+    --accent: #d8f3dc;
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+
+    --text-main: #2b2d42;
+    --text-muted: #6c757d;
+
+    --border-color: #e9ecef;
+
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+              0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+    --radius: 8px;
+
+    /* Colores para estados de los animales */
+    --badge-activo: #2b9348;
+    --badge-venta: #0077b6;
+    --badge-baja: #d90429;
+    --badge-traslado: #e07a5f;
+}
+
+
+/* =====================================================
+   2. CONFIGURACIÓN GENERAL
+   ===================================================== */
+
+* {box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+
+    /* Columna: header arriba, contenido al medio, pie abajo */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+   
+}
+
+
+/* =====================================================
+   3. ENCABEZADO Y NAVEGACIÓN
+   ===================================================== */
+
+.header {
+    background-color: var(--primary-dark);
+    color: white;
+    padding: 1rem 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header__logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header__logo {
+    height: 80px;
+    width: auto;
+    border-radius: var(--radius);
+    background-color: rgb(196, 196, 192);
+}
+
+.header__logo-container h1 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+}
+
+.header__logo-container p {
+    font-size: 0.85rem;
+    color: var(--accent);
+}
+
+.header__nav--menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.header__nav--menu a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius);
+
+    transition: all 0.2s ease;
+}
+
+.header__nav--menu a:hover,
+.header__nav--menu a.active {
+    background-color: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+
+
+/* =====================================================
+   4. CONTENIDO PRINCIPAL
+   ===================================================== */
+
+.content { 
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+        
+}
+
+.bienvenida {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary-light);
+
+    margin-bottom: 2rem;
+}
+
+.bienvenida h2 {
+    color: var(--primary-dark);
+    margin-bottom: 0.75rem;
+}
+
+.bienvenida p {
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+
+/* =====================================================
+   5. PANEL Y TARJETAS DE MÓDULOS
+   ===================================================== */
+
+.panel h2 {
+    color: var(--primary-dark);
+    font-size: 1.3rem;
+
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+
+    border-bottom: 2px solid var(--accent);
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjeta {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+    transition: transform 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-3px);
+}
+
+.tarjeta h3 {
+    color: var(--primary-dark);
+}
+
+.tarjeta p {
+    flex: 1;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.boton {
+    display: inline-block;
+    align-self: flex-start;
+
+    background-color: var(--primary);
+    color: white;
+    text-decoration: none;
+
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius);
+
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.boton:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* =====================================================
+   6. PIE DE PÁGINA
+   ===================================================== */
+
+.pie {
+    background-color: var(--primary-dark);
+    color: var(--accent);
+
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+}
+
+
+/* =====================================================
+   7. SECCIONES Y MÓDULOS (páginas internas)
+   ===================================================== */
+
+.section-card {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+
+    margin-bottom: 2rem;
+}
+
+.section-card h3 {
+    color: var(--primary-dark);
+    font-size: 1.2rem;
+
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+
+    border-bottom: 2px solid var(--accent);
+}
+
+
+/* =====================================================
+   8. FORMULARIOS
+   ===================================================== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 0.6rem 0.8rem;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(82, 183, 136, 0.2);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+
+    border: none;
+    padding: 0.75rem 1.5rem;
+
+    border-radius: var(--radius);
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+    align-self: flex-start;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* =====================================================
+   9. TABLAS DE DATOS
+   ===================================================== */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+    background-color: #f1f5f9;
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.data-table tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* =====================================================
+   10. ETIQUETAS DE ESTADO (BADGES)
+   ===================================================== */
+
+.badge {
+    display: inline-block;
+
+    padding: 0.25rem 0.6rem;
+
+    border-radius: 50px;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    color: white;
+    text-transform: capitalize;
+}
+
+.badge-activo   { background-color: var(--badge-activo); }
+.badge-venta    { background-color: var(--badge-venta); }
+.badge-baja     { background-color: var(--badge-baja); }
+.badge-traslado { background-color: var(--badge-traslado); }
+
+
+/* =====================================================
+   11. ADAPTACIÓN A CELULARES Y TABLETS
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .content {
+        padding: 1rem;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+}

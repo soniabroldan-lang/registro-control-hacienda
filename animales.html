@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Animales - Gestión de Hacienda</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO DEL SISTEMA -->
+    <header class="header">
+
+        <div class="header__logo-container">
+
+            <img
+                class="header__logo"
+                src="logo1.png"
+                alt="Logo del establecimiento">
+
+            <div>
+                <h1>Gestión de Hacienda</h1>
+                <p>Sistema de gestión y seguimiento de ganado bovino</p>
+            </div>
+
+        </div>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="header__nav--menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="animales.html" class="active">Animales</a>
+            <a href="reproduccion.html">Reproducción</a>
+            <a href="nacimientos.html">Nacimientos</a>
+            <a href="sanidad.html">Sanidad</a>
+            <a href="engorde.html">Engorde</a>
+            <a href="consultas.html">Consultas</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+
+        <!-- FORMULARIO DE ALTA -->
+        <section class="section-card">
+
+            <h3>Registrar animal</h3>
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="caravana">N° de caravana</label>
+                        <input type="text" id="caravana" name="caravana" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="categoria">Categoría</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Seleccionar</option>
+                            <option value="vaca">Vaca</option>
+                            <option value="toro">Toro</option>
+                            <option value="vaquillona">Vaquillona</option>
+                            <option value="novillo">Novillo</option>
+                            <option value="ternero">Ternero</option>
+                            <option value="ternera">Ternera</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ubicacion">Ubicación</label>
+                        <select id="ubicacion" name="ubicacion" required>
+                             <option value="">Seleccionar</option>
+                             <option value="recria">Recría</option>
+                              <option value="tambo">Tambo</option>
+                              <option value="feedlot">Feedlot</option>
+                               <option value="lote_vaca_seca">Lote de vacas secas</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado" name="estado" required>
+                            <option value="activo">Activo</option>
+                            <option value="vendido">Vendido</option>
+                            <option value="baja">Baja</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <br>
+
+                <button type="submit" class="btn-primary">Guardar animal</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- LISTADO DE ANIMALES -->
+        <section class="section-card">
+
+            <h3>Listado de animales</h3>
+
+            <div class="table-responsive">
+
+        <table class="data-table">
+
+    <thead>
+        <tr>
+            <th>Caravana</th>
+            <th>Categoría</th>
+            <th>Ubicación</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <!-- Fila de ejemplo -->
+        <tr>
+            <td>AR-0002</td>
+            <td>Novillo</td>
+            <td>Feedlot</td>
+            <td>
+                <span class="badge badge-venta">Vendido</span>
+            </td>
+            <td>Editar | Eliminar</td>
+        </tr>
+
+    </tbody>
+
+</table>        
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            Sistema de Gestión de Hacienda — Versión Piloto
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
